@@ -1,8 +1,8 @@
 # Cirrus Vision SF50 G2 — Native X-Plane 12 Community Overhaul
-**Release v1.1.0**
+**Release v1.1.1**
 
 [![X-Plane 12 Compatible](https://img.shields.io/badge/X--Plane-12.00%2B-blue.svg)](https://www.x-plane.com/)
-[![Version](https://img.shields.io/badge/version-v1.1.0-green.svg)](https://github.com/Simmer77/Cirrus-Vision-SF50-G2-XP12/releases)
+[![Version](https://img.shields.io/badge/version-v1.1.1-green.svg)](https://github.com/Simmer77/Cirrus-Vision-SF50-G2-XP12/releases)
 [![Aircraft](https://img.shields.io/badge/Type-Very%20Light%20Jet%20(VLJ)-orange.svg)]()
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-lightgrey.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
@@ -19,7 +19,12 @@ A dedicated, pre-calibrated official SimBrief airframe profile matching the nati
 
 ---
 
-## ✈️ Key Features in v1.1.0
+## 🆕 What's New in v1.1.1
+* **High-Definition 3D Tablet Viewport (`1480 × 1020` HD)**: Upgraded the 3D cockpit panel texture (`Panel_General.png` / `Panel_General_LIT.png`) from `1024 × 1024` to **`2048 × 2048`** and expanded the `AviTab.json` / `ATTR_cockpit` display region from `490 × 294` to **`1480 × 1020` px** (**10.5× more pixels**, exact `1.45:1` physical aspect ratio). Ensures razor-sharp charts, text, and UI rendering in both **AviTab** and **XPTablet** (including VR and 4K setups) while keeping all Center GTC pages pixel-aligned.
+
+---
+
+## ✈️ Key Features
 
 ### 1. Digital Autothrottle, FADEC & Autopilot Overhaul
 * **Dedicated Autothrottle State Machine (`sf50_autopilot.lua`)**: Fully modeled digital autothrottle with native support for `Auto T`, `TOGA`, `MCT`, `KTS`, `Mach`, `FMS`, `M CRS`, and `E CRS`.
@@ -37,7 +42,7 @@ A dedicated, pre-calibrated official SimBrief airframe profile matching the nati
 ### 3. Electronic Flight Bag (EFB), AviTab & Live Dispatch Manager
 * **Fully Integrated 3D Cockpit Tablet (`tablet.obj`)**: High-fidelity tablet mounted on the captain side window articulated arm (`xPad_arm`).
   * **Quick-Release Latch & Night LED**: Click the top latch on the tablet frame or click the window mount arm to mount or stow the tablet. Features an ambient-illuminated green LED that remains visible in total cockpit darkness.
-  * **Dual-Mode Operation with Hardware/Screen Home Button**: Tap the Home button on the tablet bezel or screen to instantly switch between the **Native EFB Dispatch** page and the **AviTab Navigation Suite** (Navigraph charts, approach plates, and moving map).
+  * **Dual-Mode Operation with Hardware/Screen Home Button**: Tap the Home button on the tablet bezel or screen to instantly switch between the **Native EFB Dispatch** page and the **AviTab / XPTablet Navigation Suite** (rendered in crisp **`1480 × 1020` HD** for Navigraph charts, approach plates, moving map, and XPTablet apps).
 * **Live In-Cockpit Fuel & Payload Dispatch (`sf50_dispatch.lua`)**:
   * Adjust fuel (`MIN` 184 kg, `TABS` 429 kg, `FULL` 907 kg, `+/- 25 KG`) and cabin passengers (1 to 5 occupants) / cargo (`+/- 10 KG`) live from inside the cockpit without opening X-Plane menus.
   * Real-time Load Sheet displaying OEW (1,692 kg), Payload, Fuel, and Estimated Takeoff Weight (EST TOW) with active **Weight Envelope** status indicator.
@@ -80,7 +85,7 @@ Detailed pilot operating handbooks and command reference guides are included in 
 
 ## 📥 Installation
 
-1. Download the release archive `Cirrus_Vision_SF50_G2_XP12_v1.1.0.zip`.
+1. Download the release archive `Cirrus_Vision_SF50_G2_XP12_v1.1.1.zip`.
 2. Extract the archive into your X-Plane 12 aircraft directory so that it forms:
    ```text
    X-Plane 12/Aircraft/Cirrus Vision SF50 G2/

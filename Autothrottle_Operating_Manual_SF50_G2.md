@@ -1,5 +1,5 @@
 # Autothrottle, FADEC & Systems Operating Manual — Cirrus Vision SF50 G2 (X-Plane 12)
-**Release Version: v1.1.0**
+**Release Version: v1.1.1**
 
 This operational guide provides real-world and simulated operating procedures for the **Perspective Touch+ digital Autothrottle / FADEC system**, the integrated Garmin GFC 700 digital autopilot, and the **3D Cockpit Electronic Flight Bag (EFB)** on the **Cirrus Vision SF50 G2** in X-Plane 12.
 
@@ -144,7 +144,7 @@ A dedicated, pre-calibrated SimBrief airframe profile matching the native XP12 C
 * The EFB functions in two seamlessly integrated modes: **Native EFB Dispatch** and **AviTab Navigation Suite**.
 * **Physical & Screen Home Button**: A dedicated Home icon button is situated on the right-hand bezel of the tablet (and replicated at the bottom of the touchscreen). Clicking either button instantly toggles between:
   1. **Native EFB Dispatch Page**: In-cockpit fueling, passenger cabin seating, weight and balance calculations, and SimBrief synchronization.
-  2. **AviTab Navigation Suite**: Navigraph digital charts, geo-referenced approach plates, interactive airport moving maps, and full SimBrief OFP viewer (requires the free AviTab plugin).
+  2. **AviTab / XPTablet Navigation Suite (`1480 × 1020` HD)**: High-definition `1480 × 1020` viewport mapped onto a `2048 × 2048` 3D panel texture for crisp Navigraph digital charts, geo-referenced approach plates, interactive airport moving maps, SimBrief OFP viewing, and full **XPTablet** addon legibility (requires the free AviTab or XPTablet plugin).
 
 ### Native EFB Dispatch Page Features
 * **Calibrated High-Legibility Dark UI**: Engineered specifically for high contrast, minimal cockpit glare, and crisp readability across VR headsets and 4K displays.
